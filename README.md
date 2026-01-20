@@ -1,10 +1,6 @@
-# networkDesign-Security
+# NetworkDesign-Security
 Network Configuration and Security Analysis Project
 
-Title
-Virtual Network Configuration and Security Analysis Project
-
-Summary
 
 This coursework focuses on the design, configuration, and security analysis of a virtual network environment, with the goal of balancing usability and protection against security risks. 
 The assignment is structured to provide practical experience in building a functional network while applying fundamental security principles and analytical thinking.
